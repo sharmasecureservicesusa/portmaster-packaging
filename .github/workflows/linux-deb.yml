@@ -1,11 +1,6 @@
 name: Debian / Ubuntu
 
-on:
-  push:
-    branches: [ master ]
-  pull_request:
-    branches: [ master ]
-
+on: workflow_dispatch
 jobs:
   build-deb:
     runs-on: ubuntu-latest
