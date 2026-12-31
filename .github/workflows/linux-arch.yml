@@ -1,11 +1,6 @@
 name: Arch Linux
 
-on:
-  push:
-    branches: [ master ]
-  pull_request:
-    branches: [ master ]
-
+on: workflow_dispatch
 jobs:
   build-arch:
     runs-on: ubuntu-latest
